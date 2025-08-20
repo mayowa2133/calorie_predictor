@@ -1,0 +1,16 @@
+Duration,Heart_Rate,Age,Weight,Gender,Activity_Type,Calories_Burned
+30,120,25,70,Male,Running,350
+45,140,35,80,Male,Running,600
+60,150,45,90,Male,Running,850
+20,100,22,60,Female,Walking,150
+40,110,32,65,Female,Walking,250
+60,120,42,70,Female,Walking,350
+30,130,28,75,Male,Cycling,400
+45,145,38,85,Male,Cycling,650
+60,155,48,95,Male,Cycling,900
+25,115,26,62,Female,Swimming,300
+50,135,36,68,Female,Swimming,550
+75,145,46,72,Female,Swimming,800
+35,125,29,78,Male,Weightlifting,300
+55,140,39,88,Male,Weightlifting,500
+70,150,49,98,Male,Weightlifting,700
